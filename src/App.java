@@ -10,7 +10,7 @@ public class App {
         String sql = "CREATE TABLE IF NOT EXISTS data (" +
                      "id INT AUTO_INCREMENT PRIMARY KEY," +
                      "name VARCHAR(100) NOT NULL," +
-                     "value VARCHAR(100)" +
+                     "mobile_number VARCHAR(100)" +
                      ")";
         try (Connection conn = DriverManager.getConnection(url, user, password);
              Statement stmt = conn.createStatement()) {
